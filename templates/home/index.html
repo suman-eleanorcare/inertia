@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Bloom & Petal | Flower Shop</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background-color: #fff7f9;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff6f91, #ff9671);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.9;
+        }
+
+        nav {
+            background-color: white;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            padding: 15px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #ff6f91;
+            font-weight: 600;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 30px;
+            color: #ff6f91;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            overflow: hidden;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .card-content h3 {
+            margin: 0;
+            font-size: 22px;
+        }
+
+        .price {
+            color: #ff6f91;
+            font-size: 18px;
+            margin: 10px 0;
+        }
+
+        .card-content p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 18px;
+            background: #ff6f91;
+            color: white;
+            border-radius: 25px;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        .about {
+            background: #ffe4ec;
+            padding: 40px 20px;
+            border-radius: 20px;
+            margin-top: 60px;
+            text-align: center;
+        }
+
+        footer {
+            margin-top: 60px;
+            background: #ff6f91;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Bloom & Petal</h1>
+        <p>Fresh Flowers for Every Emotion 🌸</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Shop</a>
+        <a href="#">Occasions</a>
+        <a href="#">Contact</a>
+        <a href="#">Login</a>
+        <a href="#">Register</a>
+    </nav>
+
+    <div class="container">
+        <h2 class="section-title">Our Best Sellers</h2>
+
+        <div class="products">
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1525310072745-f49212b5ac6d" alt="Rose Bouquet">
+                <div class="card-content">
+                    <h3>Rose Romance</h3>
+                    <div class="price">₹1,299</div>
+                    <p>Classic red roses wrapped with love for special moments.</p>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93" alt="Tulips">
+                <div class="card-content">
+                    <h3>Pink Tulips</h3>
+                    <div class="price">₹999</div>
+                    <p>Soft and elegant tulips to brighten any day.</p>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946" alt="Sunflowers">
+                <div class="card-content">
+                    <h3>Sunny Sunflowers</h3>
+                    <div class="price">₹899</div>
+                    <p>Vibrant sunflowers full of joy and positivity.</p>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Mixed Flowers">
+                <div class="card-content">
+                    <h3>Mixed Delight</h3>
+                    <div class="price">₹1,499</div>
+                    <p>A colorful mix of seasonal flowers for every occasion.</p>
+                    <a href="#" class="btn">Add to Cart</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="about">
+            <h2>Why Choose Bloom & Petal?</h2>
+            <p>
+                We deliver hand-picked fresh flowers with same-day delivery.
+                Perfect for birthdays, anniversaries, weddings, and surprises 💐
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Bloom & Petal Flower Shop | Made with ❤️
+    </footer>
+
+</body>
+</html>
